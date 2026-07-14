@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "producer": "independent-verify.py@1",
+  "script_sha256_16": "faf4ec4ceb2dc6eb",
+  "run": "runs/2026-07-14-doctrine",
+  "checked_at": "2026-07-14T12:08:57.966010+00:00",
+  "results": [
+    {
+      "cmd": "test -f DOCTRINE.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "test -f AGENTS.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "test -f scripts/independent-verify.py",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "grep -q 'preuve indépendante' DOCTRINE.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "grep -q 'jamais' DOCTRINE.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "grep -q 's.auto-certifier\\|sauto-certifier\\|auto-certifier' DOCTRINE.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "grep -q 'independent-verify.py' AGENTS.md",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "python3 -c \"import ast; ast.parse(open('scripts/independent-verify.py').read())\"",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "cmd": "python3 -c \"from pathlib import Path; t=Path('scripts/independent-verify.py').read_text(); assert 'SCRIPT_ID' in t and 'verdict.json' in t\"",
+      "expect": "exit:0",
+      "ok": true,
+      "detail": "exit=0 (attendu 0)",
+      "exit": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ],
+  "memory_ref": "docs/memory/2026-07-14-doctrine-verification-independante.md",
+  "pid": 5105
+}
